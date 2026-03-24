@@ -1,9 +1,9 @@
-E-Commerce Sales Forecasting with ARIMA
+## E-Commerce Sales Forecasting with ARIMA
 
 This project analyzes e-commerce transaction data to build a time series forecasting model using ARIMA. The objective is to predict future daily sales revenue based on historical data.
 The project follows a complete data analysis and modeling pipeline, including data cleaning, forecasting, and evaluation. A baseline model is also used to compare performance.
 
-Tools and Libraries:
+## Tools and Libraries:
 - Python  
 - Pandas  
 - NumPy  
